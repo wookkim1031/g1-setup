@@ -28,6 +28,11 @@ The pages describe setup and tools only. Experiment results are not part of them
 researchers do for routes and waypoints, tight spaces, people, learned navigation and localisation, on one
 page with sources.
 
+## Ideas
+
+[Idea bank](ideas.html): ideas for later projects with the robot and the simulated hall. Nothing there is
+built yet.
+
 All scripts are in the repository: [bin/](https://github.com/wookkim1031/g1-setup/tree/main/bin).
 
 ## Words used on every page
