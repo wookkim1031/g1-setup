@@ -15,6 +15,11 @@ simulated **Unitree G1** walks around on command.
 This page lists every tool used and what each one does. Everything here is built and running. It is a
 browser animation and a simulation scene. Nothing on this page sends commands to a real robot.
 
+**Try it:** [aivillage-hall-twin.vercel.app](https://aivillage-hall-twin.vercel.app) (works on a phone
+too; the microphone button needs Chrome or Edge).
+
+![The viewer from above: the hall with the robot panel on the right and the robot's head-camera view in the corner](img/hall-twin-overview.jpg)
+
 Last updated: 2 December 2026.
 
 ---
@@ -173,6 +178,8 @@ A `vercel.json` sets the right content type for `.glb` files.
 
 The robot in the viewer is an animation in the browser: no physics engine, no real robot. It has three
 parts, built separately and then joined.
+
+![The G1 walking to the stage on the command "geh zur Bühne", with the follow camera on; bottom right is what its head camera sees](img/hall-twin-follow.jpg)
 
 ### The robot model
 
